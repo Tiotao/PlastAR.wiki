@@ -4,9 +4,9 @@ Download ADF Manager from following address:
 
 ## Download ADF and Marker XML
 * [Project Room ADF](https://plastar.slack.com/files/yiwen/F4TQ136KZ/1403b96e-a3f3-4d10-a62b-3f7a33fc231d)
-* [Marker XML](https://plastar.slack.com/files/yiwen/F4SD5AYE5/1403b96e-a3f3-4d10-a62b-3f7a33fc231d.xml)
-
-
+* [Project Room Marker XML](https://plastar.slack.com/files/yiwen/F4SD5AYE5/1403b96e-a3f3-4d10-a62b-3f7a33fc231d.xml)
+* HoA ADF (To be updated)
+* HoA Marker XML (To be updated)
 
 ## Save ADF and Marker XML
 * Save ADF to sdcard root address `/sdcard/`

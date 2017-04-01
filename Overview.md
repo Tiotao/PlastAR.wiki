@@ -40,3 +40,11 @@ Browse a collection of postcards with story content
 **Update Information**
 
 A server that builds cast assets (information, photo, model) in Unity binary and push to Tango.
+
+# Set-up Guide
+* Install PlastAR apk and ADFManager apk on Google Tango
+* Save respective ADF and Marker XML (project room or HoA) to Google Tango and add it using ADFManager
+* Ready to experience!
+
+# Update Content Guide
+to be updated

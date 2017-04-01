@@ -1,6 +1,7 @@
 # Procedure
 ## Install ADF Manager
 Download ADF Manager from following address:
+[ADF Manager](https://plastar.slack.com/files/yiwen/F4T1X27U3/adfmanager.apk)
 
 ## Download ADF and Marker XML
 * [Project Room ADF](https://plastar.slack.com/files/yiwen/F4TQ136KZ/1403b96e-a3f3-4d10-a62b-3f7a33fc231d)

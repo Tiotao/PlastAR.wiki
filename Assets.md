@@ -1,1 +1,1 @@
-![Alt](images/AssetStructure.png)
+[[/images/AssetStructure.png]]

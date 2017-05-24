@@ -123,6 +123,10 @@ Click `Export`
 
 [[/images/setup/import-custom-package.png]]
 
+Note: Do not import Scripts and Shaders
+
+[[/images/setup/no-override.png]]
+
 ### 4. Adjustments and Review
 
 Enable Slider to simulate finger sliding on Tango screen, make sure hotspots are in the right place

@@ -69,7 +69,7 @@ Cast Position file is saved at `/sdcard/Android/data/com.projecttango.plastar/fi
 
 ### 1. Import ADF
 
-Copy the ADF file into Tango directory `/sdcard0`
+Copy the ADF file into Tango directory `/sdcard/`
 
 Open ADF Manager
 

@@ -88,6 +88,9 @@ Copy the Cast position file to following address: `/sdcard/Android/data/com.proj
 
 Organize the cast information into the suggest format
 
+A sample can be found here: `https://github.com/Tiotao/Plastar-assetbundler/tree/master/Assets/Resources/cast000`
+where `000` is the id of the cast.
+
 Copy the folder to `Resource` folder in Content Builder Project
 
 Open Content Builder Project, Find Bundler Object in Hierarchy

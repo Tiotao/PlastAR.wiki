@@ -12,6 +12,7 @@
 ## Develop Machine
 - Unity 5.5.2f1 (with android building environment)
 - Android Stuido
+- Android SDK (APK 17)
 
 ## Google Tango
 - Tango Explorer
